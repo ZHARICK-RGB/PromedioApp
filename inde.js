@@ -1,14 +1,15 @@
-function validarNota(nota){
+function promedioNotas(nota1, nota2, nota3){
 
-    if(nota < 0 || nota > 5){
-        console.log("Nota inválida");
-        console.log("Error")
+    let promedio = (nota1 + nota2 + nota3) / 3;
+
+    console.log("El promedio es: " + promedio);
+
+    if(promedio >= 3){
+        console.log("El estudiante APRUEBA");
     }else{
-        console.log("Nota válida");
-        console.log("Hola mundo")
+        console.log("El estudiante REPRUEBA");
     }
 
 }
 
-validarNota(4);
-
+promedioNotas(4,3,2);
